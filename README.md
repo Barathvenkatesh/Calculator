@@ -85,12 +85,10 @@ PROGRAM
 
 OUTPUT
 
-<img width="1473" height="922" alt="Screenshot 2026-12-07 172025" src="https://github.com/user-attachments/assets/984759f7-08b1-48f0-9e8b-a53c97f614a9" />
+<img width="1328" height="806" alt="Screenshot 2026-12-08 103758" src="https://github.com/user-attachments/assets/b9d43e1f-edf2-4fb0-929b-3c6f0870489d" />
 
 
 
 RESULT
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
 
-RESULT
-Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
